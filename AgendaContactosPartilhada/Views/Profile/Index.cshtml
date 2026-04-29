@@ -1,0 +1,92 @@
+﻿@model AgendaContactosPartilhada.ViewModels.ProfileViewModel
+
+@{
+    ViewData["Title"] = "Meu Perfil";
+}
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="form-card">
+            <h3 class="mb-3">Dados do Perfil</h3>
+            <p class="text-muted">Atualiza os teus dados básicos.</p>
+
+            <form asp-action="UpdateProfile" method="post">
+                <input type="hidden" asp-for="Id" />
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label asp-for="Nome" class="form-label"></label>
+                        <input asp-for="Nome" class="form-control" />
+                        <span asp-validation-for="Nome" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Email" class="form-label"></label>
+                        <input asp-for="Email" class="form-control" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Perfil</label>
+                        <input value="@Model.RoleName" class="form-control" readonly />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Grupo</label>
+                        <input value="@Model.GroupName" class="form-control" readonly />
+                    </div>
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-person-check-fill"></i> Atualizar Perfil
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="form-card">
+            <h3 class="mb-3">Alterar Password</h3>
+            <p class="text-muted">Define uma nova password para a tua conta.</p>
+
+            <form asp-action="ChangePassword" method="post">
+                <input type="hidden" asp-for="Id" />
+                <input type="hidden" asp-for="Nome" />
+                <input type="hidden" asp-for="Email" />
+                <input type="hidden" asp-for="RoleName" />
+                <input type="hidden" asp-for="GroupName" />
+
+                <div class="mb-3">
+                    <label asp-for="CurrentPassword" class="form-label">Password Atual</label>
+                    <input asp-for="CurrentPassword" class="form-control" />
+                    <span asp-validation-for="CurrentPassword" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="NewPassword" class="form-label">Nova Password</label>
+                    <input asp-for="NewPassword" class="form-control" />
+                    <span asp-validation-for="NewPassword" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="ConfirmNewPassword" class="form-label">Confirmar Nova Password</label>
+                    <input asp-for="ConfirmNewPassword" class="form-control" />
+                    <span asp-validation-for="ConfirmNewPassword" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-dark">
+                    <i class="bi bi-shield-lock-fill"></i> Alterar Password
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,194 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="stats-grid">
+    <div class="stat-card bg-card-1">
+        <h3>Total de Contactos</h3>
+        <div class="stat-number">@ViewBag.TotalContacts</div>
+        <p>Registos disponíveis no sistema.</p>
+    </div>
+
+    <div class="stat-card bg-card-2">
+        <h3>Utilizadores</h3>
+        <div class="stat-number">@ViewBag.TotalUsers</div>
+        <p>Pessoas com acesso à plataforma.</p>
+    </div>
+
+    <div class="stat-card bg-card-3">
+        <h3>Grupos</h3>
+        <div class="stat-number">@ViewBag.TotalGroups</div>
+        <p>Equipas e departamentos registados.</p>
+    </div>
+
+    <div class="stat-card bg-card-4">
+        <h3>Contactos Pessoais</h3>
+        <div class="stat-number">@ViewBag.TotalPessoais</div>
+        <p>Contactos privados por utilizador.</p>
+    </div>
+
+    <div class="stat-card bg-card-5">
+        <h3>Contactos Profissionais</h3>
+        <div class="stat-number">@ViewBag.TotalProfissionais</div>
+        <p>Contactos de contexto profissional.</p>
+    </div>
+
+    <div class="stat-card bg-card-6">
+        <h3>Partilhados</h3>
+        <div class="stat-number">@ViewBag.TotalPartilhados</div>
+        <p>Contactos visíveis à equipa.</p>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-lg-7">
+        <div class="page-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h4 class="mb-1">Distribuição de Contactos</h4>
+                    <p class="text-muted mb-0">Comparação entre pessoais, profissionais, partilhados e favoritos.</p>
+                </div>
+            </div>
+
+            <canvas id="contactsChart" height="130"></canvas>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="page-card h-100">
+            <h4 class="mb-3">Resumo Rápido</h4>
+
+            <div class="d-flex justify-content-between align-items-center border rounded-4 p-3 mb-3">
+                <div>
+                    <strong>Favoritos</strong>
+                    <div class="text-muted small">Contactos marcados como importantes</div>
+                </div>
+                <span class="badge bg-warning text-dark fs-6">@ViewBag.TotalFavoritos</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center border rounded-4 p-3 mb-3">
+                <div>
+                    <strong>Pessoais</strong>
+                    <div class="text-muted small">Privados e individuais</div>
+                </div>
+                <span class="badge bg-secondary fs-6">@ViewBag.TotalPessoais</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center border rounded-4 p-3 mb-3">
+                <div>
+                    <strong>Profissionais</strong>
+                    <div class="text-muted small">Ligados ao contexto de trabalho</div>
+                </div>
+                <span class="badge bg-primary fs-6">@ViewBag.TotalProfissionais</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center border rounded-4 p-3">
+                <div>
+                    <strong>Partilhados</strong>
+                    <div class="text-muted small">Disponíveis para a equipa</div>
+                </div>
+                <span class="badge bg-success fs-6">@ViewBag.TotalPartilhados</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="quick-grid">
+    <div class="quick-card">
+        <div class="icon">
+            <i class="bi bi-person-plus-fill"></i>
+        </div>
+        <h4>Novo Contacto</h4>
+        <p>Criar rapidamente um novo contacto pessoal ou profissional.</p>
+        <a asp-controller="Contacts" asp-action="Create" class="btn btn-primary">Abrir</a>
+    </div>
+
+    <div class="quick-card">
+        <div class="icon">
+            <i class="bi bi-person-vcard-fill"></i>
+        </div>
+        <h4>Lista de Contactos</h4>
+        <p>Consultar, pesquisar, editar e eliminar contactos existentes.</p>
+        <a asp-controller="Contacts" asp-action="Index" class="btn btn-outline-primary">Ver lista</a>
+    </div>
+
+    <div class="quick-card">
+        <div class="icon">
+            <i class="bi bi-bell-fill"></i>
+        </div>
+        <h4>Notificações</h4>
+        <p>Ver eventos e mensagens internas da tua conta.</p>
+        <a asp-controller="Notifications" asp-action="Index" class="btn btn-outline-primary">Abrir</a>
+    </div>
+
+    <div class="quick-card">
+        <div class="icon">
+            <i class="bi bi-person-badge-fill"></i>
+        </div>
+        <h4>Meu Perfil</h4>
+        <p>Atualizar os teus dados e alterar password.</p>
+        <a asp-controller="Profile" asp-action="Index" class="btn btn-outline-primary">Gerir</a>
+    </div>
+
+    @if (Context.Session.GetString("UserRole") == "Administrador")
+    {
+        <div class="quick-card">
+            <div class="icon">
+                <i class="bi bi-people-fill"></i>
+            </div>
+            <h4>Gestão de Utilizadores</h4>
+            <p>Administrar utilizadores, perfis e estado de acesso.</p>
+            <a asp-controller="Users" asp-action="Index" class="btn btn-outline-primary">Gerir</a>
+        </div>
+
+        <div class="quick-card">
+            <div class="icon">
+                <i class="bi bi-diagram-3-fill"></i>
+            </div>
+            <h4>Gestão de Grupos</h4>
+            <p>Criar e organizar equipas para partilha de contactos.</p>
+            <a asp-controller="Groups" asp-action="Index" class="btn btn-outline-primary">Gerir</a>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const ctx = document.getElementById('contactsChart');
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Pessoais', 'Profissionais', 'Partilhados', 'Favoritos'],
+                datasets: [{
+                    label: 'Quantidade',
+                    data: [
+                        @ViewBag.TotalPessoais,
+                        @ViewBag.TotalProfissionais,
+                        @ViewBag.TotalPartilhados,
+                        @ViewBag.TotalFavoritos
+                    ],
+                    borderWidth: 1,
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        display: true
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            precision: 0
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+}

@@ -1,0 +1,27 @@
+﻿@model AgendaContactosPartilhada.Models.Group
+
+@{
+	ViewData["Title"] = "Eliminar Grupo";
+}
+
+<h2>Eliminar Grupo</h2>
+
+<h4>Tem a certeza que deseja eliminar este grupo?</h4>
+
+<div>
+
+	<p><strong>Nome:</strong> @Model.Nome</p>
+
+	<p><strong>Descrição:</strong> @Model.Descricao</p>
+
+</div>
+
+<form asp-action="DeleteConfirmed">
+
+	<input type="hidden" asp-for="Id" />
+
+	<button type="submit" class="btn btn-danger">Eliminar</button>
+
+	<a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+
+</form>

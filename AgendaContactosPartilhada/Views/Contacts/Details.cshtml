@@ -1,0 +1,46 @@
+﻿@model AgendaContactosPartilhada.Models.Contact
+
+@{
+    ViewData["Title"] = "Detalhes";
+}
+
+<h1>Detalhes do Contacto</h1>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-3">Nome</dt>
+        <dd class="col-sm-9">@Model.Nome</dd>
+
+        <dt class="col-sm-3">Telefone</dt>
+        <dd class="col-sm-9">@Model.Telefone</dd>
+
+        <dt class="col-sm-3">Email</dt>
+        <dd class="col-sm-9">@Model.Email</dd>
+
+        <dt class="col-sm-3">Empresa</dt>
+        <dd class="col-sm-9">@Model.Empresa</dd>
+
+        <dt class="col-sm-3">Cargo</dt>
+        <dd class="col-sm-9">@Model.Cargo</dd>
+
+        <dt class="col-sm-3">Classificação</dt>
+        <dd class="col-sm-9">@Model.TipoClassificacao</dd>
+
+        <dt class="col-sm-3">Partilhado</dt>
+        <dd class="col-sm-9">@(Model.IsShared ? "Sim" : "Não")</dd>
+
+        <dt class="col-sm-3">Grupo</dt>
+        <dd class="col-sm-9">@Model.Group?.Nome</dd>
+
+        <dt class="col-sm-3">Criado por</dt>
+        <dd class="col-sm-9">@Model.CreatedByUser?.Nome</dd>
+
+        <dt class="col-sm-3">Observações</dt>
+        <dd class="col-sm-9">@Model.Observacoes</dd>
+    </dl>
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Editar</a>
+    <a asp-action="Index" class="btn btn-secondary">Voltar</a>
+</p>

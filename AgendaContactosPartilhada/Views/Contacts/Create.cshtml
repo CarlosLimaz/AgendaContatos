@@ -1,0 +1,91 @@
+﻿@model AgendaContactosPartilhada.Models.Contact
+
+@{
+    ViewData["Title"] = "Novo Contacto";
+}
+
+<div class="form-card">
+    <h3 class="mb-3">Criar Novo Contacto</h3>
+    <p class="text-muted">Preencha os dados do contacto e defina a classificação adequada.</p>
+
+    <form asp-action="Create" method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label asp-for="Nome" class="form-label"></label>
+                <input asp-for="Nome" class="form-control" />
+                <span asp-validation-for="Nome" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Telefone" class="form-label"></label>
+                <input asp-for="Telefone" class="form-control" />
+                <span asp-validation-for="Telefone" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Email" class="form-label"></label>
+                <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Empresa" class="form-label"></label>
+                <input asp-for="Empresa" class="form-control" />
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Cargo" class="form-label"></label>
+                <input asp-for="Cargo" class="form-control" />
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="TipoClassificacao" class="form-label"></label>
+                <select asp-for="TipoClassificacao" class="form-select">
+                    <option value="Pessoal">Pessoal</option>
+                    <option value="Profissional">Profissional</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="GroupId" class="form-label">Grupo</label>
+                <select asp-for="GroupId" asp-items="ViewBag.GroupId" class="form-select">
+                    <option value="">-- Selecionar --</option>
+                </select>
+            </div>
+
+            <div class="col-md-3 d-flex align-items-end">
+                <div class="form-check">
+                    <input asp-for="IsShared" class="form-check-input" />
+                    <label asp-for="IsShared" class="form-check-label">Partilhar com grupo</label>
+                </div>
+            </div>
+
+            <div class="col-md-3 d-flex align-items-end">
+                <div class="form-check">
+                    <input asp-for="IsFavorite" class="form-check-input" />
+                    <label asp-for="IsFavorite" class="form-check-label">Marcar como favorito</label>
+                </div>
+            </div>
+
+            <div class="col-12">
+                <label asp-for="Observacoes" class="form-label"></label>
+                <textarea asp-for="Observacoes" class="form-control"></textarea>
+            </div>
+        </div>
+
+        <div class="mt-4 d-flex gap-2">
+            <button type="submit" class="btn btn-primary">
+                <i class="bi bi-check-circle-fill"></i> Guardar
+            </button>
+            <a asp-action="Index" class="btn btn-outline-secondary">Voltar</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

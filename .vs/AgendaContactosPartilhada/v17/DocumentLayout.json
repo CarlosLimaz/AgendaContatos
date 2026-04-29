@@ -1,0 +1,900 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\migrations\\20260324161110_addforgotpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\migrations\\20260324161110_addforgotpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\viewmodels\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\viewmodels\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\viewmodels\\forgotpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\viewmodels\\forgotpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\models\\passwordresettoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\models\\passwordresettoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\migrations\\20260318094616_addnotificationschartandpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\migrations\\20260318094616_addnotificationschartandpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\contacts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\contacts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\notifications\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\notifications\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\contacts\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\contacts\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\contacts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\contacts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\controllers\\groupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\controllers\\groupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\groups\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\groups\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\services\\contactaccessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\services\\contactaccessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\groups\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\groups\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\groups\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\groups\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\groups\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\groups\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\contacts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\contacts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\contacts\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\contacts\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\migrations\\20260311094423_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\migrations\\20260311094423_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\migrations\\20260317160248_addauditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\migrations\\20260317160248_addauditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\migrations\\20260318091742_addprofileandnotifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\migrations\\20260318091742_addprofileandnotifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|c:\\users\\aluno\\documents\\agendacontactospartilhada - carlos lima\\agendacontactospartilhada\\agendacontactospartilhada\\migrations\\20260318085916_addfavoritesandadvancedsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4FDC32-67D9-45CC-AEC6-072846109C25}|AgendaContactosPartilhada\\AgendaContactosPartilhada.csproj|solutionrelative:agendacontactospartilhada\\migrations\\20260318085916_addfavoritesandadvancedsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260324161110_AddForgotPassword.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260324161110_AddForgotPassword.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Migrations\\20260324161110_AddForgotPassword.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260324161110_AddForgotPassword.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Migrations\\20260324161110_AddForgotPassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:11:10.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T16:10:20.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T16:09:51.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResetPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\ViewModels\\ResetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\ViewModels\\ResetPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\ViewModels\\ResetPasswordViewModel.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\ViewModels\\ResetPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:08:49.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ForgotPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\ViewModels\\ForgotPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\ViewModels\\ForgotPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\ViewModels\\ForgotPasswordViewModel.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\ViewModels\\ForgotPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:08:21.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAGsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:06:26.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PasswordResetToken.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\PasswordResetToken.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Models\\PasswordResetToken.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\PasswordResetToken.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Models\\PasswordResetToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:06:21.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAAAJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:04:06.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20260318091742_AddProfileAndNotifications.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260318091742_AddProfileAndNotifications.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Migrations\\20260318091742_AddProfileAndNotifications.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260318091742_AddProfileAndNotifications.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Migrations\\20260318091742_AddProfileAndNotifications.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:17:42.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:04:58.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAAMEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T09:58:21.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:01:21.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260318094616_AddNotificationsChartAndPdf.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260318094616_AddNotificationsChartAndPdf.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Migrations\\20260318094616_AddNotificationsChartAndPdf.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260318094616_AddNotificationsChartAndPdf.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Migrations\\20260318094616_AddNotificationsChartAndPdf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:46:16.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Controllers\\ContactsController.cs",
+              "ViewState": "AgIAAJYBAAAAAAAAAAAAAMwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:04:38.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Index.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Contacts\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Index.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Contacts\\Index.cshtml",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAAAKYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:07:58.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:14:46.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Controllers\\NotificationsController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:15:21.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Profile\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T09:16:08.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Notifications\\Index.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Notifications\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Notifications\\Index.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Notifications\\Index.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T09:16:48.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\ViewModels\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\ViewModels\\ProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\ViewModels\\ProfileViewModel.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\ViewModels\\ProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:14:15.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAJMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:17:51.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Services\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Services\\NotificationService.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:13:04.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\Notification.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:11:21.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T09:56:48.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Create.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Contacts\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Create.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Contacts\\Create.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:08:23.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\User.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:00:18.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Program.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Program.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Program.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAEAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:03:11.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20260318085916_AddFavoritesAndAdvancedSearch.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260318085916_AddFavoritesAndAdvancedSearch.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Migrations\\20260318085916_AddFavoritesAndAdvancedSearch.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260318085916_AddFavoritesAndAdvancedSearch.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Migrations\\20260318085916_AddFavoritesAndAdvancedSearch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:59:16.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Edit.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Contacts\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Edit.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Contacts\\Edit.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:09:04.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\SQLQuery1.sql",
+              "RelativeToolTip": "AgendaContactosPartilhada\\SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-11T09:50:02.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GroupsController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\GroupsController.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Controllers\\GroupsController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\GroupsController.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Controllers\\GroupsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:18:40.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Models\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\AuditLog.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Models\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:55:06.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\Contact.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Models\\Contact.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:00:43.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuditService.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Services\\AuditService.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Services\\AuditService.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Services\\AuditService.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Services\\AuditService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:56:41.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20260317160248_AddAuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260317160248_AddAuditLog.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Migrations\\20260317160248_AddAuditLog.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260317160248_AddAuditLog.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Migrations\\20260317160248_AddAuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:02:48.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:06:51.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\appsettings.json",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\appsettings.json",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\appsettings.json",
+              "RelativeToolTip": "AgendaContactosPartilhada\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T16:03:33.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Groups\\Index.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Groups\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Groups\\Index.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Groups\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:19:25.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAADQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:09:48.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAADgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:09:31.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "AgendaContactosPartilhada\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAD0BAAAAAAAAAAAswGkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-17T14:46:22.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PasswordService.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Services\\PasswordService.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Services\\PasswordService.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Services\\PasswordService.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Services\\PasswordService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:01:58.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:02:05.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ContactAccessService.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Services\\ContactAccessService.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Services\\ContactAccessService.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Services\\ContactAccessService.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Services\\ContactAccessService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:02:52.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:10:01.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Groups\\Create.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Groups\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Groups\\Create.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Groups\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:19:47.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Groups\\Edit.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Groups\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Groups\\Edit.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Groups\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:20:04.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Groups\\Delete.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Groups\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Groups\\Delete.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Groups\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:20:24.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:10:13.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20260311094423_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260311094423_InitialCreate.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Migrations\\20260311094423_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Migrations\\20260311094423_InitialCreate.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Migrations\\20260311094423_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T09:44:23.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Details.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Contacts\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Details.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Contacts\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:09:30.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Delete.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Contacts\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Contacts\\Delete.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Contacts\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:10:08.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:07:06.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\Group.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Models\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T15:59:59.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "AgendaContactosPartilhada\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\AgendaContactosPartilhada - Carlos Lima\\AgendaContactosPartilhada\\AgendaContactosPartilhada\\Models\\Role.cs",
+              "RelativeToolTip": "AgendaContactosPartilhada\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T15:59:26.301Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

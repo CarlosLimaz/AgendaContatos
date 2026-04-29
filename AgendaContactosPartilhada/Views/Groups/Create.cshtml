@@ -1,0 +1,27 @@
+﻿@model AgendaContactosPartilhada.Models.Group
+
+@{
+	ViewData["Title"] = "Criar Grupo";
+}
+
+<h2>Criar Grupo</h2>
+
+<form asp-action="Create">
+
+	<div class="form-group">
+		<label>Nome</label>
+		<input asp-for="Nome" class="form-control" />
+	</div>
+
+	<div class="form-group">
+		<label>Descrição</label>
+		<input asp-for="Descricao" class="form-control" />
+	</div>
+
+	<br />
+
+	<button type="submit" class="btn btn-success">Guardar</button>
+
+	<a asp-action="Index" class="btn btn-secondary">Voltar</a>
+
+</form>

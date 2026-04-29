@@ -1,0 +1,27 @@
+﻿@model AgendaContactosPartilhada.Models.User
+
+@{
+    ViewData["Title"] = "Eliminar Utilizador";
+}
+
+<h2>Eliminar Utilizador</h2>
+
+<h4>Tem a certeza que deseja eliminar este utilizador?</h4>
+
+<div>
+
+    <p><strong>Nome:</strong> @Model.Nome</p>
+
+    <p><strong>Email:</strong> @Model.Email</p>
+
+</div>
+
+<form asp-action="DeleteConfirmed">
+
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+
+</form>
